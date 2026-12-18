@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="https://raw.githubusercontent.com/Orea-Meet/orea-meet/main/assets/banner.svg" alt="Orea Meet — Private conversations. Open technology." width="100%" />
+<img src="https://raw.githubusercontent.com/Orea-Meet/.github/main/assets/banner.svg" alt="Orea Meet — Private conversations. Open technology." width="100%" />
 
 <br />
 
